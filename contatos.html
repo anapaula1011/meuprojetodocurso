@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="style_contato.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="Imagens/icon home.png" type="image/x-icon">
+    <title>Contatos</title>
+</head>
+<body>
+    <header id="menu"> 
+    <img class="logo" src="Imagens/Agatha icon.jpg" width="200px">
+
+        <h1>Portfólio e Currículo</h1>
+    <h2>Ana Paula Pereira Lima Rodrigues</h2>
+
+<nav>
+    <details> <summary> Menu </summary>
+    <a class="links1" href="index.html">Currículo</a>
+    <a class="links1" href="portfólio.html">Portfólio</a>
+    <a class="links1" href="contatos.html">Contatos</a> 
+    </details> 
+</nav>
+    </header>
+    
+    <main>
+        <div id="info1">
+    <h3>Informações Pessoais</h3>
+    <ul>
+       End: Rua: Hades Martinez, Cidade: São Paulo, Estado: São Paulo, Telefone: (11) 98484-2317, E-mail: anarodrigues@gmail.com, Brasileira solteira</li>
+    </ul>
+</div>
+
+    </main>
+
+    <main>
+    <form action="mailto:">
+
+
+    <fieldset>
+                
+    <legend> Identificação do Usuário </legend>
+
+    <p>
+                    
+    <label for="Nome"> Nome: </label>
+
+    <input type="text" name="Nome" id="cnome" size="50" maxlength="45" placeholder="Digite aqui o seu nome completo." required autocomplete="on" autofocus >
+
+    </p>
+
+
+    <p>
+        <label for="senha"> Senha: </label>
+       <input type="password" nome="senha" id="csenha" size="10" max="8" placeholder="8 digitos">
+
+
+
+    </p>
+
+    <p>
+        <label for="E-mail"> E-mail: </label>
+        <input type="password" name="E-mail" id="ce-mail" size="30" max="8" placeholder="Digite o seu e-mail" required>
+
+
+
+    </p>
+    
+    <legend> Sexo </legend>
+    <p>
+
+        <input type="radio" name="Sexo" id="Cmasc">
+        <label for="Sexo"> Masculino </label>
+
+    </p>
+
+    <p>
+        <input type="radio" name="Sexo" id="Cfem">
+        <label for="Sexo"> Feminino </label>
+
+    </p>
+
+    <p>
+       <input type="radio" name="Sexo" id="coutros">
+       <label for="Sexo"> Outros </label>
+
+    </p>
+ 
+
+
+<p>
+    <label for="Data de nascimento"> Data de Nascimento</label>
+    <input type="date" name="data" id="cdata">
+</p>
+
+
+</fieldset>
+
+<fieldset>  
+    <legend> Endereço do Usuário </legend>
+
+    <p>
+        <label for="logradouro"> Logradouro </label>
+        <input type="text" name="Rua" id="crua" size="50" maxlength="50" placeholder="Rua.,Av.,Trav...">
+
+
+
+    
+ </p>
+
+ <p> 
+    <label for="Número">Número</label>
+    <input type="number" name="num" id="cnum" size="5" min="0" max="9999" step="1" value="1">
+
+
+ </p>
+
+ <p>
+
+    <label for=""> Estado: </label>
+    <select name="Estado" id="cestado"> 
+    <option value=""> Selecione um estado </option>
+   
+<option value="AC">Acre</option>
+<option value="AL">Alagoas</option>
+<option value="AP">Amapá</option>
+<option value="AM">Amazonas</option>
+<option value="BA">Bahia</option>
+<option value="CE">Ceará</option>
+<option value="ES">Espírito Santo</option>
+<option value="GO">Goiás</option>
+<option value="MA">Maranhão</option>
+<option value="MT">Mato Grosso</option>
+<option value="MS">Mato Grosso do Sul</option>
+<option value="MG">Minas Gerais</option>
+<option value="PA">Pará</option>
+<option value="PB">Paraíba</option>
+<option value="PR">Paraná</option>
+<option value="PE">Pernambuco</option>
+<option value="PI">Piauí</option>
+<option value="RJ">Rio de Janeiro</option>
+<option value="RN">Rio Grande do Norte</option>
+<option value="RS">Rio Grande do Sul</option>
+<option value="RO">Rondônia</option>
+<option value="RR">Roraima</option>
+<option value="SC">Santa Catarina</option>
+<option value="SP">São Paulo</option>
+<option value="SE">Sergipe</option>
+<option value="TO">Tocantins</option>
+<option value="DF">Distrito Federal</option>
+</select> 
+<p> 
+<label for="Cidade"> Cidade </label>
+<input type="text" id="ccidade" size="20" maxlength="20" placeholder="Digite a cidade que você mora">
+</p>
+
+
+ </p>
+
+
+
+
+
+
+</fieldset>
+
+<legend> Mensagem do Usúario </legend>
+<p>
+
+    <label for=""> Mensagem </label>
+
+</p>
+
+
+<p>
+
+    <textarea name="msg" id="cmsg" cols="50" rows="10" placeholder="Digite aqui sua mensagem" maxlength="1000">
+
+</textarea>
+
+</p>
+
+<fieldset> 
+   <input type="button" value="Enviar" class="btn" name="Enviar">
+   <input type="reset" value="Limpar" class="btn" name="Limpar">
+
+
+</fieldset>
+
+</form>
+
+     </main>
+
+
+</body>
+</html>
